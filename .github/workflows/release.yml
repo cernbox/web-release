@@ -34,7 +34,7 @@ jobs:
       - uses: actions/setup-python@5fda3b95a4ea91299a34e894583c3862153e4b97 # v7.0.0
         if: inputs.release_type == 'prod'
         with:
-          python-version: '3.x'
+          python-version: '3.12'
           architecture: 'x64'
       - name: Install bump2version
         if: inputs.release_type == 'prod'
